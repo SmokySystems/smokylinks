@@ -1,0 +1,8 @@
+.git
+.github
+.wordpress-org
+.gitignore
+.distignore
+README.md
+node_modules
+*.zip
