@@ -1,0 +1,34 @@
+09f1ff|Šo saiti neizdevās pievienot automātiski. Atlasiet tekstu redaktorā un pievienojiet saiti ar roku.
+0048cd|Šajā tekstā nav atrastas jaunas saišu iespējas.
+392325|Sasaistīt tekstu
+a176ca|(bāreņlapa)
+32210b|Pievienot saiti
+8da70d|Neizdevās ielādēt ieteikumus. Mēģiniet vēlreiz.
+0ebb2e|Meklēt saišu ieteikumus
+574a59|Iekšējo saišu ieteikumi
+b78a32|Virsraksts
+a1fa27|Veids
+6fdcad|Ienākošās saites
+26c8f3|Izejošās saites
+b1c94c|Visas
+6f3280|Bāreņlapas
+2e46ea|(bez nosaukuma)
+4351cf|Skatīt
+ec3c98|Neviena lapa nav atrasta.
+a9dbaf|Saišu pārskats
+6ccf6d|SmokyLinks
+81bfc5|SmokyLinks iestatījumi
+f4f707|Iestatījumi
+6662fc|Pārbaudītas %1$d no %2$d lapām…
+e9f36d|Kaut kas nogāja greizi. Mēģiniet vēlreiz.
+41dee5|SmokyLinks – Saišu pārskats
+8c34cd|Saišu indekss vēl nav izveidots. Noklikšķiniet uz “Pārbaudīt visas lapas”, lai saskaitītu vietnes iekšējās saites.
+2410fe|Pārbaudīt visas lapas
+41ec48|Uz bāreņlapām nenorāda neviena iekšējā saite. Meklētājprogrammām un apmeklētājiem tās ir grūti atrast. Pievienojiet saites uz tām no saistītām lapām.
+9003fc|Meklēt lapas
+04d144|Satura veidi
+89d070|Saišu ieteikumi un pārskats aptver šos satura veidus. Pēc izmaiņām vēlreiz pārbaudiet visas lapas saišu pārskata ekrānā.
+128253|Ieteikumi vienam ierakstam
+f7ecd8|SmokyLinks nepieciešams PHP paplašinājums mbstring. Lūdziet savam mitinātājam to ieslēgt.
+c92683|SmokyLinks – Iekšējo saišu ieteikumi
+b73bab|Rakstīšanas laikā iesaka iekšējās saites, pievieno tās ar vienu klikšķi un parāda, uz kurām lapām nenorāda neviena iekšējā saite.

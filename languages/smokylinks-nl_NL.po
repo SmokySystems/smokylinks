@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: nl_NL\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "Deze link kon niet automatisch worden toegevoegd. Selecteer de tekst in de editor en voeg de link met de hand toe."
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "Geen nieuwe linkmogelijkheden gevonden in deze tekst."
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "Link de tekst"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(verweesde pagina)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "Link toevoegen"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "Suggesties konden niet worden geladen. Probeer het opnieuw."
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "Linksuggesties zoeken"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "Suggesties voor interne links"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "Titel"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "Type"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "Inkomende links"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "Uitgaande links"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "Alle"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "Verweesde pagina's"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(geen titel)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "Bekijken"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "Geen pagina's gevonden."
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "Linkrapport"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "SmokyLinks-instellingen"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "Instellingen"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "%1$d van %2$d pagina's gescand…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "Er is iets misgegaan. Probeer het opnieuw."
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – Linkrapport"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "De linkindex is nog niet opgebouwd. Klik op ‘Alle pagina's scannen’ om de interne links op je site te tellen."
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "Alle pagina's scannen"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "Naar verweesde pagina's verwijzen geen interne links. Zoekmachines en bezoekers vinden ze moeilijk. Voeg op verwante pagina's links ernaartoe toe."
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "Pagina's zoeken"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "Inhoudstypen"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "De linksuggesties en het rapport omvatten deze inhoudstypen. Scan na een wijziging alle pagina's opnieuw op het scherm Linkrapport."
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "Suggesties per bericht"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks heeft de PHP-extensie mbstring nodig. Vraag je host om die in te schakelen."
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – Suggesties voor interne links"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "Stelt interne links voor terwijl je schrijft, voegt ze met één klik toe en toont naar welke pagina's geen interne links verwijzen."

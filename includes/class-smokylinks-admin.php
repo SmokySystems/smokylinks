@@ -353,7 +353,7 @@ class SmokyLinks_Admin {
 			SMOKYLINKS_VERSION,
 			true
 		);
-		wp_set_script_translations( 'smokylinks-editor', 'smokylinks' );
+		wp_set_script_translations( 'smokylinks-editor', 'smokylinks', SMOKYLINKS_DIR . 'languages' );
 	}
 
 	/**
@@ -405,7 +405,7 @@ class SmokyLinks_Admin {
 		}
 
 		wp_enqueue_script( 'smokylinks-classic', SMOKYLINKS_URL . 'assets/classic.js', array( 'wp-api-fetch', 'wp-i18n' ), SMOKYLINKS_VERSION, true );
-		wp_set_script_translations( 'smokylinks-classic', 'smokylinks' );
+		wp_set_script_translations( 'smokylinks-classic', 'smokylinks', SMOKYLINKS_DIR . 'languages' );
 		wp_localize_script( 'smokylinks-classic', 'smokylinksClassic', array( 'postId' => (int) $post->ID ) );
 	}
 

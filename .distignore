@@ -6,3 +6,6 @@
 README.md
 node_modules
 *.zip
+tools
+languages/*.po
+languages/*.pot

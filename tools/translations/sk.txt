@@ -1,0 +1,34 @@
+09f1ff|Tento odkaz sa nepodarilo pridať automaticky. Označte text v editore a pridajte odkaz ručne.
+0048cd|V tomto texte sa nenašli žiadne nové možnosti odkazov.
+392325|Prepojiť text
+a176ca|(osirelá stránka)
+32210b|Pridať odkaz
+8da70d|Návrhy sa nepodarilo načítať. Skúste to znova.
+0ebb2e|Nájsť návrhy odkazov
+574a59|Návrhy interných odkazov
+b78a32|Názov
+a1fa27|Typ
+6fdcad|Prichádzajúce odkazy
+26c8f3|Odchádzajúce odkazy
+b1c94c|Všetky
+6f3280|Osirelé stránky
+2e46ea|(bez názvu)
+4351cf|Zobraziť
+ec3c98|Nenašli sa žiadne stránky.
+a9dbaf|Prehľad odkazov
+6ccf6d|SmokyLinks
+81bfc5|Nastavenia SmokyLinks
+f4f707|Nastavenia
+6662fc|Prehľadaných %1$d z %2$d stránok…
+e9f36d|Niečo sa pokazilo. Skúste to znova.
+41dee5|SmokyLinks – Prehľad odkazov
+8c34cd|Index odkazov ešte nebol vytvorený. Kliknutím na „Prehľadať všetky stránky“ spočítate interné odkazy na webe.
+2410fe|Prehľadať všetky stránky
+41ec48|Na osirelé stránky nevedie žiadny interný odkaz. Vyhľadávače aj návštevníci ich ťažko nájdu. Pridajte na ne odkazy zo súvisiacich stránok.
+9003fc|Hľadať stránky
+04d144|Typy obsahu
+89d070|Návrhy odkazov a prehľad zahŕňajú tieto typy obsahu. Po zmene znova prehľadajte všetky stránky na obrazovke Prehľad odkazov.
+128253|Návrhov na článok
+f7ecd8|SmokyLinks potrebuje rozšírenie PHP mbstring. Požiadajte svojho poskytovateľa hostingu, aby ho zapol.
+c92683|SmokyLinks – Návrhy interných odkazov
+b73bab|Pri písaní navrhuje interné odkazy, pridá ich jedným kliknutím a ukáže, na ktoré stránky nevedie žiadny interný odkaz.

@@ -1,0 +1,34 @@
+09f1ff|Tautan ini tidak dapat ditambahkan secara otomatis. Pilih teks di editor dan tambahkan tautan secara manual.
+0048cd|Tidak ada peluang tautan baru di teks ini.
+392325|Tautkan teks
+a176ca|(halaman yatim)
+32210b|Tambah tautan
+8da70d|Saran tidak dapat dimuat. Silakan coba lagi.
+0ebb2e|Cari saran tautan
+574a59|Saran tautan internal
+b78a32|Judul
+a1fa27|Jenis
+6fdcad|Tautan masuk
+26c8f3|Tautan keluar
+b1c94c|Semua
+6f3280|Halaman yatim
+2e46ea|(tanpa judul)
+4351cf|Lihat
+ec3c98|Tidak ada halaman ditemukan.
+a9dbaf|Laporan tautan
+6ccf6d|SmokyLinks
+81bfc5|Pengaturan SmokyLinks
+f4f707|Pengaturan
+6662fc|%1$d dari %2$d halaman dipindai…
+e9f36d|Terjadi kesalahan. Coba lagi.
+41dee5|SmokyLinks – Laporan tautan
+8c34cd|Indeks tautan belum dibuat. Klik “Pindai semua halaman” untuk menghitung tautan internal di situs Anda.
+2410fe|Pindai semua halaman
+41ec48|Tidak ada tautan internal yang mengarah ke halaman yatim. Mesin pencari dan pengunjung sulit menemukannya. Tambahkan tautan ke halaman itu dari halaman terkait.
+9003fc|Cari halaman
+04d144|Jenis konten
+89d070|Saran tautan dan laporan mencakup jenis konten ini. Setelah mengubahnya, pindai lagi semua halaman di layar Laporan tautan.
+128253|Saran per pos
+f7ecd8|SmokyLinks memerlukan ekstensi PHP mbstring. Minta penyedia hosting Anda untuk mengaktifkannya.
+c92683|SmokyLinks – Saran Tautan Internal
+b73bab|Menyarankan tautan internal saat Anda menulis, menambahkannya dengan satu klik, dan menunjukkan halaman yang tidak memiliki tautan internal.

@@ -4,7 +4,7 @@ Tags: internal links, internal linking, seo, orphan pages, link suggestions
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,9 @@ No. It only adds a link when you click “Add link”.
 Its settings and its database table are removed. Links you added stay in your content.
 
 == Changelog ==
+
+= 0.2.0 =
+* The plugin speaks 63 languages and follows the language of WordPress by itself.
 
 = 0.1.0 =
 * First release.

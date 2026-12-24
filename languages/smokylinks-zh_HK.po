@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: zh_HK\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "無法自動新增這個連結。請在編輯器中選取文字，然後手動新增連結。"
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "在這段文字中找不到新的連結機會。"
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "連結文字"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "（孤立頁面）"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "新增連結"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "無法載入建議。請再試一次。"
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "尋找連結建議"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "內部連結建議"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "標題"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "類型"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "連入連結"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "連出連結"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "全部"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "孤立頁面"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(無標題)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "檢視"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "找不到頁面。"
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "連結報告"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "SmokyLinks 設定"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "設定"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "已掃描 %1$d / %2$d 個頁面…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "發生錯誤。請再試一次。"
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – 連結報告"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "連結索引尚未建立。點選「掃描所有頁面」即可統計網站上的內部連結。"
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "掃描所有頁面"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "沒有任何內部連結指向孤立頁面，搜尋引擎和訪客都很難找到它們。請從相關頁面加入指向它們的連結。"
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "搜尋頁面"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "內容類型"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "連結建議與報告涵蓋這些內容類型。變更後，請在連結報告頁面重新掃描所有頁面。"
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "每篇文章的建議數"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks 需要 PHP mbstring 擴充功能。請聯絡你的主機商啟用它。"
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – 內部連結建議"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "在你寫作時建議內部連結，按一下即可加入，並顯示哪些頁面沒有內部連結指向。"

@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: hr\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "Ovu poveznicu nije moguće dodati automatski. Označite tekst u uređivaču i dodajte poveznicu ručno."
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "U ovom tekstu nisu pronađene nove mogućnosti za poveznice."
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "Poveži tekst"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(stranica siroče)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "Dodaj poveznicu"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "Prijedlozi se nisu mogli učitati. Pokušajte ponovno."
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "Pronađi prijedloge poveznica"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "Prijedlozi internih poveznica"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "Naslov"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "Vrsta"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "Dolazne poveznice"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "Odlazne poveznice"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "Sve"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "Stranice siročad"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(bez naslova)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "Prikaži"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "Nema pronađenih stranica."
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "Izvješće o poveznicama"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "Postavke SmokyLinksa"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "Postavke"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "Pregledano %1$d od %2$d stranica…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "Nešto je pošlo po zlu. Pokušajte ponovno."
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – Izvješće o poveznicama"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "Indeks poveznica još nije izrađen. Kliknite „Pregledaj sve stranice” da biste prebrojali interne poveznice na web-stranici."
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "Pregledaj sve stranice"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "Na stranice siročad ne vodi nijedna interna poveznica. Tražilice i posjetitelji teško ih pronalaze. Dodajte poveznice na njih s povezanih stranica."
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "Pretraži stranice"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "Vrste sadržaja"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "Prijedlozi poveznica i izvješće obuhvaćaju ove vrste sadržaja. Nakon promjene ponovno pregledajte sve stranice na zaslonu Izvješće o poveznicama."
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "Prijedloga po objavi"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks treba PHP proširenje mbstring. Zamolite svog pružatelja hostinga da ga uključi."
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – Prijedlozi internih poveznica"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "Predlaže interne poveznice dok pišete, dodaje ih jednim klikom i pokazuje na koje stranice ne vodi nijedna interna poveznica."

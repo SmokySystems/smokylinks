@@ -1,0 +1,34 @@
+09f1ff|Ovu poveznicu nije moguće dodati automatski. Označite tekst u uređivaču i dodajte poveznicu ručno.
+0048cd|U ovom tekstu nisu pronađene nove mogućnosti za poveznice.
+392325|Poveži tekst
+a176ca|(stranica siroče)
+32210b|Dodaj poveznicu
+8da70d|Prijedlozi se nisu mogli učitati. Pokušajte ponovno.
+0ebb2e|Pronađi prijedloge poveznica
+574a59|Prijedlozi internih poveznica
+b78a32|Naslov
+a1fa27|Vrsta
+6fdcad|Dolazne poveznice
+26c8f3|Odlazne poveznice
+b1c94c|Sve
+6f3280|Stranice siročad
+2e46ea|(bez naslova)
+4351cf|Prikaži
+ec3c98|Nema pronađenih stranica.
+a9dbaf|Izvješće o poveznicama
+6ccf6d|SmokyLinks
+81bfc5|Postavke SmokyLinksa
+f4f707|Postavke
+6662fc|Pregledano %1$d od %2$d stranica…
+e9f36d|Nešto je pošlo po zlu. Pokušajte ponovno.
+41dee5|SmokyLinks – Izvješće o poveznicama
+8c34cd|Indeks poveznica još nije izrađen. Kliknite „Pregledaj sve stranice” da biste prebrojali interne poveznice na web-stranici.
+2410fe|Pregledaj sve stranice
+41ec48|Na stranice siročad ne vodi nijedna interna poveznica. Tražilice i posjetitelji teško ih pronalaze. Dodajte poveznice na njih s povezanih stranica.
+9003fc|Pretraži stranice
+04d144|Vrste sadržaja
+89d070|Prijedlozi poveznica i izvješće obuhvaćaju ove vrste sadržaja. Nakon promjene ponovno pregledajte sve stranice na zaslonu Izvješće o poveznicama.
+128253|Prijedloga po objavi
+f7ecd8|SmokyLinks treba PHP proširenje mbstring. Zamolite svog pružatelja hostinga da ga uključi.
+c92683|SmokyLinks – Prijedlozi internih poveznica
+b73bab|Predlaže interne poveznice dok pišete, dodaje ih jednim klikom i pokazuje na koje stranice ne vodi nijedna interna poveznica.

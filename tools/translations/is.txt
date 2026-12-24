@@ -1,0 +1,34 @@
+09f1ff|Ekki tókst að bæta þessum tengli við sjálfkrafa. Veldu textann í ritlinum og bættu tenglinum við handvirkt.
+0048cd|Engir nýir tenglamöguleikar fundust í þessum texta.
+392325|Tengja textann
+a176ca|(munaðarlaus síða)
+32210b|Bæta við tengli
+8da70d|Ekki tókst að sækja tillögur. Reyndu aftur.
+0ebb2e|Finna tenglatillögur
+574a59|Tillögur að innri tenglum
+b78a32|Titill
+a1fa27|Tegund
+6fdcad|Tenglar inn
+26c8f3|Tenglar út
+b1c94c|Allt
+6f3280|Munaðarlausar síður
+2e46ea|(enginn titill)
+4351cf|Skoða
+ec3c98|Engar síður fundust.
+a9dbaf|Tenglaskýrsla
+6ccf6d|SmokyLinks
+81bfc5|Stillingar SmokyLinks
+f4f707|Stillingar
+6662fc|%1$d af %2$d síðum skannaðar…
+e9f36d|Eitthvað fór úrskeiðis. Reyndu aftur.
+41dee5|SmokyLinks – Tenglaskýrsla
+8c34cd|Tenglaskráin hefur ekki verið búin til enn. Smelltu á „Skanna allar síður“ til að telja innri tengla á vefnum þínum.
+2410fe|Skanna allar síður
+41ec48|Engir innri tenglar vísa á munaðarlausar síður. Leitarvélar og gestir eiga erfitt með að finna þær. Bættu við tenglum á þær frá skyldum síðum.
+9003fc|Leita að síðum
+04d144|Efnistegundir
+89d070|Tenglatillögur og skýrslan ná yfir þessar efnistegundir. Skannaðu allar síður aftur á skjánum Tenglaskýrsla eftir breytingu.
+128253|Tillögur á hverja færslu
+f7ecd8|SmokyLinks þarf PHP-viðbótina mbstring. Biddu hýsingaraðilann þinn að virkja hana.
+c92683|SmokyLinks – Tillögur að innri tenglum
+b73bab|Leggur til innri tengla á meðan þú skrifar, bætir þeim við með einum smelli og sýnir hvaða síður hafa enga innri tengla sem vísa á þær.

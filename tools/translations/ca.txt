@@ -1,0 +1,34 @@
+09f1ff|No s'ha pogut afegir aquest enllaç automàticament. Seleccioneu el text a l'editor i afegiu l'enllaç a mà.
+0048cd|No s'han trobat noves oportunitats d'enllaç en aquest text.
+392325|Enllaça el text
+a176ca|(pàgina òrfena)
+32210b|Afegeix l'enllaç
+8da70d|No s'han pogut carregar els suggeriments. Torneu-ho a provar.
+0ebb2e|Cerca suggeriments d'enllaços
+574a59|Suggeriments d'enllaços interns
+b78a32|Títol
+a1fa27|Tipus
+6fdcad|Enllaços entrants
+26c8f3|Enllaços sortints
+b1c94c|Totes
+6f3280|Pàgines òrfenes
+2e46ea|(sense títol)
+4351cf|Mostra
+ec3c98|No s'ha trobat cap pàgina.
+a9dbaf|Informe d'enllaços
+6ccf6d|SmokyLinks
+81bfc5|Configuració de SmokyLinks
+f4f707|Configuració
+6662fc|S'han analitzat %1$d de %2$d pàgines…
+e9f36d|Alguna cosa ha anat malament. Torna-ho a provar.
+41dee5|SmokyLinks – Informe d'enllaços
+8c34cd|L'índex d'enllaços encara no s'ha creat. Feu clic a «Analitza totes les pàgines» per comptar els enllaços interns del lloc.
+2410fe|Analitza totes les pàgines
+41ec48|Les pàgines òrfenes no reben cap enllaç intern. Als cercadors i als visitants els costa trobar-les. Afegiu-hi enllaços des de pàgines relacionades.
+9003fc|Cerca pàgines
+04d144|Tipus de contingut
+89d070|Els suggeriments d'enllaços i l'informe abasten aquests tipus de contingut. Després de canviar-los, torneu a analitzar totes les pàgines a la pantalla Informe d'enllaços.
+128253|Suggeriments per entrada
+f7ecd8|SmokyLinks necessita l'extensió mbstring del PHP. Demaneu al vostre allotjament que l'activi.
+c92683|SmokyLinks – Suggeriments d'enllaços interns
+b73bab|Suggereix enllaços interns mentre escriviu, els afegeix amb un clic i mostra quines pàgines no reben cap enllaç intern.

@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: fi\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "Linkkiä ei voitu lisätä automaattisesti. Valitse teksti editorissa ja lisää linkki käsin."
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "Tekstistä ei löytynyt uusia linkkimahdollisuuksia."
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "Linkitä teksti"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(orpo sivu)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "Lisää linkki"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "Ehdotuksia ei voitu ladata. Yritä uudelleen."
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "Etsi linkkiehdotuksia"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "Sisäisten linkkien ehdotukset"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "Otsikko"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "Tyyppi"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "Saapuvat linkit"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "Lähtevät linkit"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "Kaikki"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "Orvot sivut"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(ei otsikkoa)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "Näytä"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "Sivuja ei löytynyt."
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "Linkkiraportti"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "SmokyLinks-asetukset"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "Asetukset"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "%1$d/%2$d sivua tarkistettu…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "Jokin meni pieleen. Yritä uudelleen."
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – Linkkiraportti"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "Linkkihakemistoa ei ole vielä luotu. Laske sivustosi sisäiset linkit napsauttamalla ”Tarkista kaikki sivut”."
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "Tarkista kaikki sivut"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "Orpoihin sivuihin ei johda yhtään sisäistä linkkiä. Hakukoneiden ja kävijöiden on vaikea löytää niitä. Lisää niihin linkkejä aiheeseen liittyviltä sivuilta."
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "Etsi sivuja"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "Sisältötyypit"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "Linkkiehdotukset ja raportti kattavat nämä sisältötyypit. Tarkista muutoksen jälkeen kaikki sivut uudelleen Linkkiraportti-näkymässä."
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "Ehdotuksia artikkelia kohden"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks tarvitsee PHP:n mbstring-laajennuksen. Pyydä palveluntarjoajaasi ottamaan se käyttöön."
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – Sisäisten linkkien ehdotukset"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "Ehdottaa sisäisiä linkkejä kirjoittaessasi, lisää ne yhdellä napsautuksella ja näyttää, mihin sivuihin ei johda sisäisiä linkkejä."

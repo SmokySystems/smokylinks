@@ -1,0 +1,34 @@
+09f1ff|Ezt a linket nem sikerült automatikusan beilleszteni. Jelöld ki a szöveget a szerkesztőben, és add hozzá a linket kézzel.
+0048cd|Ebben a szövegben nem található új linkelési lehetőség.
+392325|Szöveg linkelése:
+a176ca|(árva oldal)
+32210b|Link hozzáadása
+8da70d|A javaslatokat nem sikerült betölteni. Próbáld újra.
+0ebb2e|Linkjavaslatok keresése
+574a59|Belső linkek javaslatai
+b78a32|Cím
+a1fa27|Típus
+6fdcad|Bejövő linkek
+26c8f3|Kimenő linkek
+b1c94c|Összes
+6f3280|Árva oldalak
+2e46ea|(nincs cím)
+4351cf|Megtekintés
+ec3c98|Nem található oldal.
+a9dbaf|Linkjelentés
+6ccf6d|SmokyLinks
+81bfc5|SmokyLinks beállításai
+f4f707|Beállítások
+6662fc|%1$d/%2$d oldal átvizsgálva…
+e9f36d|Valami elromlott. Próbáld újra.
+41dee5|SmokyLinks – Linkjelentés
+8c34cd|A linkindex még nem készült el. Kattints az „Összes oldal átvizsgálása” gombra a webhely belső linkjeinek megszámolásához.
+2410fe|Összes oldal átvizsgálása
+41ec48|Az árva oldalakra egyetlen belső link sem mutat. A keresők és a látogatók nehezen találják meg őket. Linkelj rájuk a kapcsolódó oldalakról.
+9003fc|Oldalak keresése
+04d144|Tartalomtípusok
+89d070|A linkjavaslatok és a jelentés ezekre a tartalomtípusokra terjednek ki. Módosítás után vizsgáld át újra az összes oldalt a Linkjelentés képernyőn.
+128253|Javaslatok bejegyzésenként
+f7ecd8|A SmokyLinks működéséhez szükség van a PHP mbstring bővítményére. Kérd meg a tárhelyszolgáltatódat, hogy kapcsolja be.
+c92683|SmokyLinks – Belső linkek javaslatai
+b73bab|Írás közben belső linkeket javasol, egy kattintással beilleszti őket, és megmutatja, mely oldalakra nem mutat belső link.

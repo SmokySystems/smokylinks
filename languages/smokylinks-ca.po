@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: ca\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "No s'ha pogut afegir aquest enllaç automàticament. Seleccioneu el text a l'editor i afegiu l'enllaç a mà."
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "No s'han trobat noves oportunitats d'enllaç en aquest text."
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "Enllaça el text"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(pàgina òrfena)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "Afegeix l'enllaç"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "No s'han pogut carregar els suggeriments. Torneu-ho a provar."
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "Cerca suggeriments d'enllaços"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "Suggeriments d'enllaços interns"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "Títol"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "Tipus"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "Enllaços entrants"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "Enllaços sortints"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "Totes"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "Pàgines òrfenes"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(sense títol)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "Mostra"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "No s'ha trobat cap pàgina."
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "Informe d'enllaços"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "Configuració de SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "Configuració"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "S'han analitzat %1$d de %2$d pàgines…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "Alguna cosa ha anat malament. Torna-ho a provar."
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – Informe d'enllaços"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "L'índex d'enllaços encara no s'ha creat. Feu clic a «Analitza totes les pàgines» per comptar els enllaços interns del lloc."
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "Analitza totes les pàgines"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "Les pàgines òrfenes no reben cap enllaç intern. Als cercadors i als visitants els costa trobar-les. Afegiu-hi enllaços des de pàgines relacionades."
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "Cerca pàgines"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "Tipus de contingut"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "Els suggeriments d'enllaços i l'informe abasten aquests tipus de contingut. Després de canviar-los, torneu a analitzar totes les pàgines a la pantalla Informe d'enllaços."
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "Suggeriments per entrada"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks necessita l'extensió mbstring del PHP. Demaneu al vostre allotjament que l'activi."
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – Suggeriments d'enllaços interns"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "Suggereix enllaços interns mentre escriviu, els afegeix amb un clic i mostra quines pàgines no reben cap enllaç intern."
