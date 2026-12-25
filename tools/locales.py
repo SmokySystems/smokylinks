@@ -86,4 +86,5 @@ LOCALES = {
     'tt_RU': {'module': 'tt', 'plural': 'one'},
     'ceb': {'module': 'ceb', 'plural': 'n != 1'},
     'gu': {'module': 'gu', 'plural': 'n != 1'},
+    'mr': {'module': 'mr', 'plural': 'n != 1'},
 }
