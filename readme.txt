@@ -4,7 +4,7 @@ Tags: internal links, internal linking, seo, orphan pages, link suggestions
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,9 @@ No. It only adds a link when you click “Add link”.
 Its settings and its database table are removed. Links you added stay in your content.
 
 == Changelog ==
+
+= 0.2.2 =
+* 15 more languages, 98 in total. New: Afrikaans, Welsh, Esperanto, West Frisian, Javanese, Occitan, Kurdish (Kurmanji), Kyrgyz, Tatar, Cebuano, Gujarati, Marathi, Telugu, Kannada and Malayalam.
 
 = 0.2.1 =
 * 20 more languages, among them Azerbaijani, Persian, Urdu, Bengali, Thai and Swahili: 83 in total.
