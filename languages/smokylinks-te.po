@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: te\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "ఈ లింక్‌ను ఆటోమేటిక్‌గా జోడించడం కుదరలేదు. ఎడిటర్‌లో టెక్స్ట్‌ను ఎంచుకుని లింక్‌ను మీరే జోడించండి."
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "ఈ టెక్స్ట్‌లో లింక్ చేయడానికి కొత్త అవకాశాలు కనబడలేదు."
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "టెక్స్ట్‌కు లింక్ చేయండి"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(లింక్‌లు లేని పేజీ)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "లింక్ జోడించండి"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "సూచనలు లోడ్ కాలేదు. మళ్లీ ప్రయత్నించండి."
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "లింక్ సూచనలను కనుగొనండి"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "అంతర్గత లింక్ సూచనలు"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "శీర్షిక"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "రకం"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "వచ్చే లింక్‌లు"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "వెళ్లే లింక్‌లు"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "అన్నీ"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "లింక్‌లు లేని పేజీలు"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(శీర్షిక లేదు)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "చూడండి"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "పేజీలు ఏవీ కనబడలేదు."
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "లింక్ నివేదిక"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "SmokyLinks సెట్టింగ్‌లు"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "సెట్టింగ్‌లు"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "%2$d పేజీలలో %1$d స్కాన్ అయ్యాయి…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "ఏదో తప్పు జరిగింది. మళ్లీ ప్రయత్నించండి."
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – లింక్ నివేదిక"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "లింక్ సూచిక ఇంకా తయారు కాలేదు. మీ వెబ్‌సైట్‌లోని అంతర్గత లింక్‌లను లెక్కించడానికి “అన్ని పేజీలను స్కాన్ చేయండి” క్లిక్ చేయండి."
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "అన్ని పేజీలను స్కాన్ చేయండి"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "లింక్‌లు లేని పేజీలకు ఏ అంతర్గత లింక్ దారి చూపదు. సెర్చ్ ఇంజిన్‌లకు, సందర్శకులకు వాటిని చేరుకోవడం కష్టం. సంబంధిత పేజీల నుండి వాటికి లింక్‌లు జోడించండి."
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "పేజీలను వెతకండి"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "కంటెంట్ రకాలు"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "లింక్ సూచనలు, నివేదిక ఈ కంటెంట్ రకాలకు వర్తిస్తాయి. దీన్ని మార్చిన తర్వాత, లింక్ నివేదిక స్క్రీన్‌లో అన్ని పేజీలను మళ్లీ స్కాన్ చేయండి."
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "ప్రతి పోస్ట్‌కు సూచనలు"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks కు PHP mbstring ఎక్స్‌టెన్షన్ అవసరం. దాన్ని ప్రారంభించమని మీ హోస్ట్‌ను అడగండి."
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – అంతర్గత లింక్ సూచనలు"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "మీరు రాస్తున్నప్పుడు అంతర్గత లింక్‌లను సూచిస్తుంది, వాటిని ఒక్క క్లిక్‌తో జోడిస్తుంది, ఏ పేజీలకు అంతర్గత లింక్‌లు లేవో చూపిస్తుంది."
