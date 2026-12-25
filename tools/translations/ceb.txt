@@ -1,0 +1,34 @@
+09f1ff|Dili kini nga link awtomatikong madugang. Pilia ang teksto sa editor ug idugang ang link pinaagi sa kamot.
+0048cd|Walay bag-ong kahigayonan sa link nga nakit-an niining teksto.
+392325|Teksto nga i-link
+a176ca|(panid nga walay link)
+32210b|Idugang ang link
+8da70d|Dili ma-load ang mga sugyot. Palihug sulayi pag-usab.
+0ebb2e|Pangitaa ang mga sugyot sa link
+574a59|Mga sugyot sa internal nga link
+b78a32|Titulo
+a1fa27|Tipo
+6fdcad|Mga link pasulod
+26c8f3|Mga link pagawas
+b1c94c|Tanan
+6f3280|Mga panid nga walay link
+2e46ea|(walay titulo)
+4351cf|Tan-awa
+ec3c98|Walay panid nga nakit-an.
+a9dbaf|Report sa link
+6ccf6d|SmokyLinks
+81bfc5|Mga setting sa SmokyLinks
+f4f707|Mga setting
+6662fc|Na-scan ang %1$d sa %2$d ka panid…
+e9f36d|Adunay sayop nga nahitabo. Palihug sulayi pag-usab.
+41dee5|SmokyLinks – Report sa link
+8c34cd|Wala pa mahimo ang index sa link. I-klik ang “I-scan ang tanang panid” aron maihap ang internal nga mga link sa imong site.
+2410fe|I-scan ang tanang panid
+41ec48|Ang mga panid nga walay link walay internal nga link nga nagtudlo kanila. Lisod kining makit-an sa mga search engine ug mga bisita. Dugangi kini og mga link gikan sa kalabotan nga mga panid.
+9003fc|Pangitaa ang mga panid
+04d144|Mga tipo sa sulod
+89d070|Kini nga mga tipo sa sulod ang gilakip sa mga sugyot sa link ug sa report. Human kini usba, i-scan pag-usab ang tanang panid sa screen nga Report sa link.
+128253|Mga sugyot kada post
+f7ecd8|Kinahanglan sa SmokyLinks ang PHP mbstring extension. Palihug hangyoa ang imong host nga i-enable kini.
+c92683|SmokyLinks – Mga Sugyot sa Internal nga Link
+b73bab|Mosugyot og internal nga mga link samtang nagsulat ka, modugang niini sa usa ka klik, ug mopakita kon unsang mga panid ang walay internal nga link nga nagtudlo kanila.

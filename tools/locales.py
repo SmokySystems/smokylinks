@@ -84,4 +84,5 @@ LOCALES = {
     'kmr': {'module': 'kmr', 'plural': 'n != 1'},
     'kir': {'module': 'kir', 'plural': 'one'},
     'tt_RU': {'module': 'tt', 'plural': 'one'},
+    'ceb': {'module': 'ceb', 'plural': 'n != 1'},
 }
