@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       SmokyLinks – Internal Link Suggestions
  * Description:       Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them.
- * Version:           0.2.0
+ * Version:           0.2.1
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            SmokySystems
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SMOKYLINKS_VERSION', '0.2.0' );
+define( 'SMOKYLINKS_VERSION', '0.2.1' );
 define( 'SMOKYLINKS_FILE', __FILE__ );
 define( 'SMOKYLINKS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SMOKYLINKS_URL', plugin_dir_url( __FILE__ ) );

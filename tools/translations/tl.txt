@@ -1,0 +1,34 @@
+09f1ff|Hindi awtomatikong naidagdag ang link na ito. Piliin ang teksto sa editor at idagdag ang link nang mano-mano.
+0048cd|Walang nakitang bagong pagkakataon para sa link sa tekstong ito.
+392325|Lagyan ng link ang teksto
+a176ca|(ulilang page)
+32210b|Magdagdag ng link
+8da70d|Hindi na-load ang mga mungkahi. Pakisubukan muli.
+0ebb2e|Humanap ng mga mungkahing link
+574a59|Mga mungkahing internal link
+b78a32|Pamagat
+a1fa27|Uri
+6fdcad|Mga papasok na link
+26c8f3|Mga palabas na link
+b1c94c|Lahat
+6f3280|Mga ulilang page
+2e46ea|(walang pamagat)
+4351cf|Tingnan
+ec3c98|Walang nakitang page.
+a9dbaf|Ulat ng mga link
+6ccf6d|SmokyLinks
+81bfc5|Mga setting ng SmokyLinks
+f4f707|Mga Setting
+6662fc|Na-scan ang %1$d sa %2$d page…
+e9f36d|Nagkaproblema. Pakisubukan muli.
+41dee5|SmokyLinks – Ulat ng mga link
+8c34cd|Hindi pa nagagawa ang index ng mga link. I-click ang “I-scan ang lahat ng page” para mabilang ang mga internal link sa iyong site.
+2410fe|I-scan ang lahat ng page
+41ec48|Walang internal link na tumuturo sa mga ulilang page. Mahirap itong mahanap ng mga search engine at bisita. Magdagdag ng mga link papunta sa mga ito mula sa mga kaugnay na page.
+9003fc|Maghanap ng page
+04d144|Mga uri ng nilalaman
+89d070|Sakop ng mga mungkahing link at ng ulat ang mga uri ng nilalamang ito. Pagkatapos itong baguhin, i-scan muli ang lahat ng page sa screen na Ulat ng mga link.
+128253|Mga mungkahi bawat post
+f7ecd8|Kailangan ng SmokyLinks ang PHP mbstring extension. Pakihiling sa iyong host na i-enable ito.
+c92683|SmokyLinks – Mga Mungkahing Internal Link
+b73bab|Nagmumungkahi ng mga internal link habang nagsusulat ka, idinaragdag ang mga ito sa isang click, at ipinapakita kung aling mga page ang walang internal link na tumuturo sa kanila.

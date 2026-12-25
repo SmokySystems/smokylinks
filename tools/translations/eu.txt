@@ -1,0 +1,34 @@
+09f1ff|Ezin izan da esteka hau automatikoki gehitu. Hautatu testua editorean eta gehitu esteka eskuz.
+0048cd|Ez da esteka-aukera berririk aurkitu testu honetan.
+392325|Estekatu testua
+a176ca|(orri umezurtza)
+32210b|Gehitu esteka
+8da70d|Ezin izan dira iradokizunak kargatu. Saiatu berriro.
+0ebb2e|Bilatu esteka-iradokizunak
+574a59|Barne-esteken iradokizunak
+b78a32|Izenburua
+a1fa27|Mota
+6fdcad|Sarrerako estekak
+26c8f3|Irteerako estekak
+b1c94c|Denak
+6f3280|Orri umezurtzak
+2e46ea|(izenbururik gabe)
+4351cf|Ikusi
+ec3c98|Ez da orririk aurkitu.
+a9dbaf|Esteken txostena
+6ccf6d|SmokyLinks
+81bfc5|SmokyLinks ezarpenak
+f4f707|Ezarpenak
+6662fc|%2$d orritik %1$d aztertuta…
+e9f36d|Zerbait gaizki joan da. Saiatu berriro.
+41dee5|SmokyLinks – Esteken txostena
+8c34cd|Esteken indizea ez da oraindik sortu. Egin klik “Aztertu orri guztiak” botoian zure guneko barne-estekak zenbatzeko.
+2410fe|Aztertu orri guztiak
+41ec48|Orri umezurtzek ez dute haietara daraman barne-estekarik. Bilatzaileei eta bisitariei zaila zaie aurkitzea. Gehitu haietarako estekak lotutako orrietatik.
+9003fc|Bilatu orriak
+04d144|Eduki motak
+89d070|Esteka-iradokizunek eta txostenak eduki mota hauek hartzen dituzte. Hau aldatu ondoren, aztertu berriro orri guztiak Esteken txostena pantailan.
+128253|Iradokizunak bidalketa bakoitzeko
+f7ecd8|SmokyLinks-ek PHPren mbstring hedapena behar du. Eskatu zure ostalariari gaitzeko.
+c92683|SmokyLinks – Barne-esteken iradokizunak
+b73bab|Barne-estekak iradokitzen ditu idatzi bitartean, klik batez gehitzen ditu, eta barne-estekarik gabeko orriak erakusten ditu.

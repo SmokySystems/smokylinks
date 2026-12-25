@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: bn_BD\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "এই লিংকটি স্বয়ংক্রিয়ভাবে যোগ করা যায়নি। এডিটরে লেখাটি নির্বাচন করে নিজে লিংক যোগ করুন।"
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "এই লেখায় নতুন লিংকের কোনো সুযোগ পাওয়া যায়নি।"
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "লেখায় লিংক দিন"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(লিংকহীন পেজ)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "লিংক যোগ করুন"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "পরামর্শ লোড করা যায়নি। আবার চেষ্টা করুন।"
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "লিংকের পরামর্শ খুঁজুন"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "অভ্যন্তরীণ লিংকের পরামর্শ"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "শিরোনাম"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "ধরন"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "আগত লিংক"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "বহির্গামী লিংক"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "সব"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "লিংকহীন পেজ"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(শিরোনাম নেই)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "দেখুন"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "কোনো পেজ পাওয়া যায়নি।"
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "লিংক রিপোর্ট"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "SmokyLinks সেটিংস"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "সেটিংস"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "%2$dটির মধ্যে %1$dটি পেজ স্ক্যান হয়েছে…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন।"
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – লিংক রিপোর্ট"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "লিংকের সূচি এখনো তৈরি হয়নি। আপনার সাইটের অভ্যন্তরীণ লিংক গুনতে “সব পেজ স্ক্যান করুন” ক্লিক করুন।"
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "সব পেজ স্ক্যান করুন"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "লিংকহীন পেজে কোনো অভ্যন্তরীণ লিংক আসে না। সার্চ ইঞ্জিন ও ভিজিটরদের পক্ষে এগুলো খুঁজে পাওয়া কঠিন। সম্পর্কিত পেজ থেকে এগুলোতে লিংক যোগ করুন।"
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "পেজ খুঁজুন"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "কনটেন্টের ধরন"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "লিংকের পরামর্শ ও রিপোর্ট এই কনটেন্টের ধরনগুলোর জন্য কাজ করে। এটি পরিবর্তনের পর লিংক রিপোর্ট স্ক্রিনে সব পেজ আবার স্ক্যান করুন।"
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "প্রতি পোস্টে পরামর্শ"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks-এর জন্য PHP mbstring এক্সটেনশন দরকার। আপনার হোস্টকে এটি চালু করতে বলুন।"
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – অভ্যন্তরীণ লিংকের পরামর্শ"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "আপনি লেখার সময় অভ্যন্তরীণ লিংকের পরামর্শ দেয়, এক ক্লিকে তা যোগ করে এবং কোন পেজে কোনো অভ্যন্তরীণ লিংক আসে না তা দেখায়।"

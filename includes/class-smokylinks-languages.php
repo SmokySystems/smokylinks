@@ -21,11 +21,14 @@ class SmokyLinks_Languages {
 	/** Variant to use for a language when the exact locale is not included. */
 	const MAIN = array(
 		'ar' => 'ar',
+		'bn' => 'bn_BD',
 		'de' => 'de_DE',
 		'es' => 'es_ES',
+		'fa' => 'fa_IR',
 		'fr' => 'fr_FR',
 		'nl' => 'nl_NL',
 		'pt' => 'pt_PT',
+		'ta' => 'ta_IN',
 		'zh' => 'zh_CN',
 	);
 
