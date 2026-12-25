@@ -75,4 +75,9 @@ LOCALES = {
     'hy': {'module': 'hy', 'plural': 'n != 1'},
     'ta_IN': {'module': 'ta', 'plural': 'n != 1'},
     'ka_GE': {'module': 'ka', 'plural': 'n != 1'},
+    'af': {'module': 'af', 'plural': 'n != 1'},
+    'cy': {'module': 'cy', 'plural': 'one'},
+    'eo': {'module': 'eo', 'plural': 'n != 1'},
+    'fy': {'module': 'fy', 'plural': 'n != 1'},
+    'jv_ID': {'module': 'jv', 'plural': 'one'},
 }

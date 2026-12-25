@@ -1,0 +1,34 @@
+09f1ff|Tautan iki ora bisa ditambahake kanthi otomatis. Pilih teks ing panyunting banjur tambahake tautane dhewe.
+0048cd|Ora ana kesempatan tautan internal anyar ing teks iki.
+392325|Dadekna teks iki tautan
+a176ca|(kaca lola)
+32210b|Tambah tautan
+8da70d|Saran ora bisa dimuat. Coba maneh.
+0ebb2e|Golek saran tautan
+574a59|Saran tautan internal
+b78a32|Irah-irahan
+a1fa27|Jinis
+6fdcad|Tautan mlebu
+26c8f3|Tautan metu
+b1c94c|Kabeh
+6f3280|Kaca lola
+2e46ea|(tanpa irah-irahan)
+4351cf|Deleng
+ec3c98|Ora ana kaca sing ditemokake.
+a9dbaf|Laporan tautan
+6ccf6d|SmokyLinks
+81bfc5|Setelan SmokyLinks
+f4f707|Setelan
+6662fc|Wis mindhai %1$d saka %2$d kaca…
+e9f36d|Ana sing salah. Coba maneh.
+41dee5|SmokyLinks – Laporan tautan
+8c34cd|Indeks tautan durung digawe. Klik “Pindhai kabeh kaca” kanggo ngetung tautan internal ing situs panjenengan.
+2410fe|Pindhai kabeh kaca
+41ec48|Kaca lola ora duwe tautan internal sing tumuju mrana. Mesin telusur lan pengunjung angel nemokake kaca kuwi. Tambahna tautan saka kaca sing gegayutan.
+9003fc|Goleki kaca
+04d144|Jinis isi
+89d070|Saran tautan lan laporan nyakup jinis isi iki. Sawise ngowahi iki, pindhai maneh kabeh kaca ing layar Laporan tautan.
+128253|Cacahing saran saben kiriman
+f7ecd8|SmokyLinks mbutuhake ekstensi PHP mbstring. Suwunen panyedhiya hosting panjenengan supaya nguripake.
+c92683|SmokyLinks – Saran Tautan Internal
+b73bab|Menehi saran tautan internal nalika panjenengan nulis, nambahake kanthi sepisan klik, lan nuduhake kaca endi sing ora duwe tautan internal sing tumuju mrana.

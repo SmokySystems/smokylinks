@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: jv_ID\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "Tautan iki ora bisa ditambahake kanthi otomatis. Pilih teks ing panyunting banjur tambahake tautane dhewe."
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "Ora ana kesempatan tautan internal anyar ing teks iki."
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "Dadekna teks iki tautan"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(kaca lola)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "Tambah tautan"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "Saran ora bisa dimuat. Coba maneh."
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "Golek saran tautan"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "Saran tautan internal"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "Irah-irahan"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "Jinis"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "Tautan mlebu"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "Tautan metu"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "Kabeh"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "Kaca lola"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(tanpa irah-irahan)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "Deleng"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "Ora ana kaca sing ditemokake."
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "Laporan tautan"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "Setelan SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "Setelan"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "Wis mindhai %1$d saka %2$d kaca…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "Ana sing salah. Coba maneh."
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – Laporan tautan"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "Indeks tautan durung digawe. Klik “Pindhai kabeh kaca” kanggo ngetung tautan internal ing situs panjenengan."
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "Pindhai kabeh kaca"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "Kaca lola ora duwe tautan internal sing tumuju mrana. Mesin telusur lan pengunjung angel nemokake kaca kuwi. Tambahna tautan saka kaca sing gegayutan."
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "Goleki kaca"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "Jinis isi"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "Saran tautan lan laporan nyakup jinis isi iki. Sawise ngowahi iki, pindhai maneh kabeh kaca ing layar Laporan tautan."
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "Cacahing saran saben kiriman"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks mbutuhake ekstensi PHP mbstring. Suwunen panyedhiya hosting panjenengan supaya nguripake."
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – Saran Tautan Internal"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "Menehi saran tautan internal nalika panjenengan nulis, nambahake kanthi sepisan klik, lan nuduhake kaca endi sing ora duwe tautan internal sing tumuju mrana."

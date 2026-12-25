@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: cy\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "Doedd dim modd ychwanegu'r ddolen hon yn awtomatig. Dewiswch y testun yn y golygydd ac ychwanegwch y ddolen â llaw."
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "Ni chafwyd cyfleoedd newydd am ddolenni yn y testun hwn."
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "Cysylltu'r testun"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(tudalen amddifad)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "Ychwanegu dolen"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "Doedd dim modd llwytho awgrymiadau. Rhowch gynnig arall arni."
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "Dod o hyd i awgrymiadau dolenni"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "Awgrymiadau dolenni mewnol"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "Teitl"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "Math"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "Dolenni i mewn"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "Dolenni allan"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "Popeth"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "Tudalennau amddifad"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(dim teitl)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "Gweld"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "Ni chafwyd tudalennau."
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "Adroddiad dolenni"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "Gosodiadau SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "Gosodiadau"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "Sganiwyd %1$d o %2$d tudalen…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "Aeth rhywbeth o'i le. Rhowch gynnig arall arni."
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – Adroddiad dolenni"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "Nid yw'r mynegai dolenni wedi'i greu eto. Cliciwch “Sganio pob tudalen” i gyfrif y dolenni mewnol ar eich gwefan."
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "Sganio pob tudalen"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "Nid oes dolenni mewnol yn pwyntio at dudalennau amddifad. Mae'n anodd i beiriannau chwilio ac ymwelwyr ddod o hyd iddynt. Ychwanegwch ddolenni atynt o dudalennau cysylltiedig."
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "Chwilio tudalennau"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "Mathau o gynnwys"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "Mae'r awgrymiadau dolenni a'r adroddiad yn cwmpasu'r mathau hyn o gynnwys. Ar ôl newid hyn, sganiwch bob tudalen eto ar sgrin yr Adroddiad dolenni."
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "Awgrymiadau fesul cofnod"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "Mae angen estyniad PHP mbstring ar SmokyLinks. Gofynnwch i'ch darparwr lletya ei alluogi."
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – Awgrymiadau Dolenni Mewnol"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "Yn awgrymu dolenni mewnol wrth i chi ysgrifennu, yn eu hychwanegu ag un clic, ac yn dangos pa dudalennau sydd heb ddolenni mewnol yn pwyntio atynt."
