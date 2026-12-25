@@ -1,0 +1,151 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyLinks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokylinks\n"
+"Language: kn\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/classic.js:139 assets/editor.js:146
+msgid "Could not add this link automatically. Select the text in the editor and add the link by hand."
+msgstr "ಈ ಲಿಂಕ್ ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸೇರಿಸಲು ಆಗಲಿಲ್ಲ. ಸಂಪಾದಕದಲ್ಲಿ ಪಠ್ಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ ಲಿಂಕ್ ಅನ್ನು ನೀವೇ ಸೇರಿಸಿ."
+
+#: assets/classic.js:148 assets/editor.js:169
+msgid "No new link opportunities found in this text."
+msgstr "ಈ ಪಠ್ಯದಲ್ಲಿ ಲಿಂಕ್ ಮಾಡಲು ಹೊಸ ಅವಕಾಶಗಳು ಸಿಗಲಿಲ್ಲ."
+
+#: assets/classic.js:158 assets/editor.js:156
+msgid "Link the text"
+msgstr "ಪಠ್ಯಕ್ಕೆ ಲಿಂಕ್ ಮಾಡಿ"
+
+#: assets/classic.js:175 assets/editor.js:162
+msgid "(orphan page)"
+msgstr "(ಲಿಂಕ್‌ಗಳಿಲ್ಲದ ಪುಟ)"
+
+#: assets/classic.js:182 assets/editor.js:164
+msgid "Add link"
+msgstr "ಲಿಂಕ್ ಸೇರಿಸಿ"
+
+#: assets/classic.js:207 assets/editor.js:133
+msgid "Could not load suggestions. Please try again."
+msgstr "ಸಲಹೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: assets/editor.js:173 includes/class-smokylinks-admin.php:389
+msgid "Find link suggestions"
+msgstr "ಲಿಂಕ್ ಸಲಹೆಗಳನ್ನು ಹುಡುಕಿ"
+
+#: assets/editor.js:184 includes/class-smokylinks-admin.php:381
+msgid "Internal link suggestions"
+msgstr "ಆಂತರಿಕ ಲಿಂಕ್ ಸಲಹೆಗಳು"
+
+#: includes/class-smokylinks-admin.php:39
+msgid "Title"
+msgstr "ಶೀರ್ಷಿಕೆ"
+
+#: includes/class-smokylinks-admin.php:40
+msgid "Type"
+msgstr "ಪ್ರಕಾರ"
+
+#: includes/class-smokylinks-admin.php:41
+msgid "Links in"
+msgstr "ಬರುವ ಲಿಂಕ್‌ಗಳು"
+
+#: includes/class-smokylinks-admin.php:42
+msgid "Links out"
+msgstr "ಹೋಗುವ ಲಿಂಕ್‌ಗಳು"
+
+#: includes/class-smokylinks-admin.php:90
+msgid "All"
+msgstr "ಎಲ್ಲಾ"
+
+#: includes/class-smokylinks-admin.php:97
+msgid "Orphan pages"
+msgstr "ಲಿಂಕ್‌ಗಳಿಲ್ಲದ ಪುಟಗಳು"
+
+#: includes/class-smokylinks-admin.php:180
+msgid "(no title)"
+msgstr "(ಶೀರ್ಷಿಕೆ ಇಲ್ಲ)"
+
+#: includes/class-smokylinks-admin.php:187
+msgid "View"
+msgstr "ನೋಡಿ"
+
+#: includes/class-smokylinks-admin.php:219
+msgid "No pages found."
+msgstr "ಯಾವುದೇ ಪುಟಗಳು ಸಿಗಲಿಲ್ಲ."
+
+#: includes/class-smokylinks-admin.php:248 includes/class-smokylinks-admin.php:265 includes/class-smokylinks-admin.php:265
+msgid "Link report"
+msgstr "ಲಿಂಕ್ ವರದಿ"
+
+#: includes/class-smokylinks-admin.php:257 includes/class-smokylinks-admin.php:258
+msgid "SmokyLinks"
+msgstr "SmokyLinks"
+
+#: includes/class-smokylinks-admin.php:266 includes/class-smokylinks-admin.php:466
+msgid "SmokyLinks settings"
+msgstr "SmokyLinks ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+#: includes/class-smokylinks-admin.php:266
+msgid "Settings"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+#. translators: 1: number of pages processed, 2: total number of pages
+#: includes/class-smokylinks-admin.php:334
+#, php-format
+msgid "Scanned %1$d of %2$d pages…"
+msgstr "%2$d ಪುಟಗಳಲ್ಲಿ %1$d ಸ್ಕ್ಯಾನ್ ಆಗಿವೆ…"
+
+#: includes/class-smokylinks-admin.php:335
+msgid "Something went wrong. Please try again."
+msgstr "ಏನೋ ತಪ್ಪಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: includes/class-smokylinks-admin.php:425
+msgid "SmokyLinks – Link report"
+msgstr "SmokyLinks – ಲಿಂಕ್ ವರದಿ"
+
+#: includes/class-smokylinks-admin.php:428
+msgid "The link index has not been built yet. Click “Scan all pages” to count the internal links on your site."
+msgstr "ಲಿಂಕ್ ಸೂಚಿಯನ್ನು ಇನ್ನೂ ರಚಿಸಲಾಗಿಲ್ಲ. ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ನ ಆಂತರಿಕ ಲಿಂಕ್‌ಗಳನ್ನು ಎಣಿಸಲು “ಎಲ್ಲಾ ಪುಟಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ” ಕ್ಲಿಕ್ ಮಾಡಿ."
+
+#: includes/class-smokylinks-admin.php:432
+msgid "Scan all pages"
+msgstr "ಎಲ್ಲಾ ಪುಟಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"
+
+#: includes/class-smokylinks-admin.php:435
+msgid "Orphan pages have no internal links pointing to them. Search engines and visitors find them hard to reach. Add links to them from related pages."
+msgstr "ಲಿಂಕ್‌ಗಳಿಲ್ಲದ ಪುಟಗಳಿಗೆ ಯಾವುದೇ ಆಂತರಿಕ ಲಿಂಕ್ ಹೋಗುವುದಿಲ್ಲ. ಹುಡುಕಾಟ ಎಂಜಿನ್‌ಗಳು ಮತ್ತು ಸಂದರ್ಶಕರಿಗೆ ಅವನ್ನು ತಲುಪುವುದು ಕಷ್ಟ. ಸಂಬಂಧಿತ ಪುಟಗಳಿಂದ ಅವಕ್ಕೆ ಲಿಂಕ್‌ಗಳನ್ನು ಸೇರಿಸಿ."
+
+#: includes/class-smokylinks-admin.php:445
+msgid "Search pages"
+msgstr "ಪುಟಗಳನ್ನು ಹುಡುಕಿ"
+
+#: includes/class-smokylinks-admin.php:471
+msgid "Content types"
+msgstr "ವಿಷಯದ ಪ್ರಕಾರಗಳು"
+
+#: includes/class-smokylinks-admin.php:481
+msgid "Link suggestions and the report cover these content types. After changing this, scan all pages again on the Link report screen."
+msgstr "ಲಿಂಕ್ ಸಲಹೆಗಳು ಮತ್ತು ವರದಿ ಈ ವಿಷಯದ ಪ್ರಕಾರಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ. ಇದನ್ನು ಬದಲಿಸಿದ ನಂತರ, ಲಿಂಕ್ ವರದಿ ಪರದೆಯಲ್ಲಿ ಎಲ್ಲಾ ಪುಟಗಳನ್ನು ಮತ್ತೆ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ."
+
+#: includes/class-smokylinks-admin.php:485
+msgid "Suggestions per post"
+msgstr "ಪ್ರತಿ ಪೋಸ್ಟ್‌ಗೆ ಸಲಹೆಗಳು"
+
+#: smokylinks.php:29
+msgid "SmokyLinks needs the PHP mbstring extension. Please ask your host to enable it."
+msgstr "SmokyLinks ಗೆ PHP mbstring ವಿಸ್ತರಣೆ ಬೇಕು. ಅದನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ನಿಮ್ಮ ಹೋಸ್ಟ್ ಅನ್ನು ಕೇಳಿ."
+
+#. Name of the plugin
+#: smokylinks.php:3
+msgid "SmokyLinks – Internal Link Suggestions"
+msgstr "SmokyLinks – ಆಂತರಿಕ ಲಿಂಕ್ ಸಲಹೆಗಳು"
+
+#. Description of the plugin
+#: smokylinks.php:4
+msgid "Suggests internal links while you write, adds them with one click, and shows which pages have no internal links pointing to them."
+msgstr "ನೀವು ಬರೆಯುವಾಗ ಆಂತರಿಕ ಲಿಂಕ್‌ಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ, ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಸೇರಿಸುತ್ತದೆ ಮತ್ತು ಯಾವ ಪುಟಗಳಿಗೆ ಆಂತರಿಕ ಲಿಂಕ್‌ಗಳಿಲ್ಲ ಎಂದು ತೋರಿಸುತ್ತದೆ."
