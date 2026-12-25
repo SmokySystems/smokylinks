@@ -83,4 +83,5 @@ LOCALES = {
     'oci': {'module': 'oci', 'plural': 'n > 1'},
     'kmr': {'module': 'kmr', 'plural': 'n != 1'},
     'kir': {'module': 'kir', 'plural': 'one'},
+    'tt_RU': {'module': 'tt', 'plural': 'one'},
 }
